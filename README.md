@@ -1,6 +1,4 @@
-# Little-Eyes
-Occhietti robot
-# Occhietti 👀
+# Little-Eyes Occhietti Robot 👀
 
 Due occhi animati su display, che si svegliano e seguono i movimenti con lo sguardo.
 
